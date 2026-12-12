@@ -48,11 +48,13 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Validate manifest and translation JSON
+        run: npm run validate
       - name: Test Babele registration and converters
-        run: node --test tests/*.test.mjs
+        run: npm test
 
       - name: Test release builder
-        run: python -B -m unittest discover -s tests -p 'test_*.py' -v
+        run: npm run test:release
 
       - name: Build and validate committed package
         shell: bash
