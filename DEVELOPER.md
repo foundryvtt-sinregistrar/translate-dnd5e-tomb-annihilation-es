@@ -36,7 +36,7 @@ Convertidores registrados: `toaActivitiesById`, `toaEffectsById`, `toaAdvancemen
 
 ## Fuentes y particularidades
 
-El perfil `text-only` ejecuta `dev-tools/buildScripts/text_only.py`. Lee las dos tablas de sustitución del commit seleccionado, exige cobertura exacta de las 47 rutas reales y rechaza referencias españolas sin resolver. Distribuye ambos README y licencia, genera manifiesto con título «Solo texto» y hashes; nunca incorpora imágenes. `dev-tools/build_light.py` delega en la misma interfaz. Las fuentes traducidas del checkout permanecen intactas. No se necesita una instalación de Foundry para construir. La variante completa no se puede reconstruir sin sus recursos externos.
+El perfil `text-only` ejecuta `dev-tools/build/text_only.py`. Lee las dos tablas de sustitución del commit seleccionado, exige cobertura exacta de las 47 rutas reales y rechaza referencias españolas sin resolver. Distribuye ambos README y licencia, genera manifiesto con título «Solo texto» y hashes; nunca incorpora imágenes. `dev-tools/build_light.py` delega en la misma interfaz. Las fuentes traducidas del checkout permanecen intactas. No se necesita una instalación de Foundry para construir. La variante completa no se puede reconstruir sin sus recursos externos.
 
 Las fuentes completas, PDF, OCR, modelos y exportaciones del producto oficial son locales. No copies sus bases de datos al paquete ni las añadas al índice. Versiona únicamente las herramientas, mappings y evidencias que corresponda compartir.
 
@@ -63,12 +63,12 @@ Para pruebas funcionales, registra versiones de Foundry, dnd5e, Babele y product
 Con el árbol limpio y los cambios confirmados:
 
 ```sh
-python -B dev-tools/buildScripts/build_release.py --dist dist --ref HEAD
+python -B dev-tools/build/build_release.py --dist dist --ref HEAD
 ```
 
 El constructor lee manifiesto, perfil y contenido del mismo commit. Genera un ZIP versionado, `translate-dnd5e-tomb-annihilation-es.zip`, `module.json` y `SHA256SUMS.txt`; el manifiesto externo es idéntico al del ZIP. Comprueba JSON, rutas, documentos obligatorios y lista de admitidos antes de sustituir salidas existentes. `--allow-dirty` permite inspeccionar contenido confirmado sin incorporar cambios locales.
 
-`dev-tools/buildScripts/release-profile.json` declara el nombre del ZIP, el canal `latest` y la variante `text-only`. En modo release, `--ref vVERSION` o `--ref SHA --release-tag vVERSION` exige correspondencia de tag, commit, versión, changelog y URLs. Los hashes cubren ambos ZIP y el manifiesto. Pruebas, herramientas, contadores, fuentes privadas y archivos de IDE quedan fuera del paquete.
+`dev-tools/build/release-profile.json` declara el nombre del ZIP, el canal `latest` y la variante `text-only`. En modo release, `--ref vVERSION` o `--ref SHA --release-tag vVERSION` exige correspondencia de tag, commit, versión, changelog y URLs. Los hashes cubren ambos ZIP y el manifiesto. Pruebas, herramientas, contadores, fuentes privadas y archivos de IDE quedan fuera del paquete.
 
 ## CI y publicación
 

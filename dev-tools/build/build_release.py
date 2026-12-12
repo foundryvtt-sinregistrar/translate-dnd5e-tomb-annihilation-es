@@ -45,7 +45,10 @@ def load_manifest(root: Path, commit: str) -> tuple[bytes, dict]:
 
 
 def load_profile(root: Path, commit: str) -> dict:
-    path = "dev-tools/buildScripts/release-profile.json"
+    path = "dev-tools/build/release-profile.json"
+    # Old commits retain their original profile path and publication contract.
+    if not git(root, "ls-tree", "--name-only", commit, "--", path).strip():
+        path = "dev-tools/buildScripts/release-profile.json"
     profile = {"archive_name": "", "manifest_channel": "latest", "variant": "standard"}
     if git(root, "ls-tree", "--name-only", commit, "--", path).strip():
         custom = json.loads(git(root, "show", f"{commit}:{path}"))

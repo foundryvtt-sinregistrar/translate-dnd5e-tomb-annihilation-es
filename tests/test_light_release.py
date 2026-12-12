@@ -10,7 +10,7 @@ class LightReleaseTests(contract.BuildReleaseTests):
         source = "modules/dnd-tomb-annihilation/assets/map.webp"
         self.meta["title"] = "Test"
         self.write_json("module.json", self.meta)
-        self.write_json("dev-tools/buildScripts/release-profile.json", {"variant": "text-only"})
+        self.write_json("dev-tools/build/release-profile.json", {"variant": "text-only"})
         self.write_json("dev-tools/translation/handout-assets.json", {"assets": [{"translation": old, "source": source}]})
         self.write_json("dev-tools/translation/atlas-assets.json", {"assets": []})
         self.write_json("compendium/items.json", {"src": old, "text": "Texto @UUID[Actor.example]"})
