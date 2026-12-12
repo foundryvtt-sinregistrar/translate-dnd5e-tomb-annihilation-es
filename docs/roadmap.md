@@ -15,6 +15,6 @@
 
 Estado: borrador integral, referencias PDF procesadas, exportación e inventario
 completados, interfaz traducida y piloto técnico creado en Foundry.
-Consultar [el estado de traducción](translation/ESTADO-TRADUCCION.md) y
-[la guía de referencias](export/README.md). Quedan la revisión editorial completa,
+Consultar [el estado de traducción](../dev-tools/translation/ESTADO-TRADUCCION.md) y
+[la guía de referencias](../dev-tools/export/README.md). Quedan la revisión editorial completa,
 la prueba de importación de toda la aventura en un mundo limpio y la publicación.

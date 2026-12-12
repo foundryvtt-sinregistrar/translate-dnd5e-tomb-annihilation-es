@@ -1,5 +1,14 @@
 # Guía de desarrollo
 
+## Common module skeleton
+
+See [architecture](docs/architecture.md) and the [release checklist](docs/release-checklist.md). Essential documentation stays at the root; general reports are in `docs/reports/`; specialized export/translation manuals stay beside their tools. Private sources are ignored, never distribution content. New private material uses `local/`, temporary output `tmp/`, releases `dist/`.
+
+The standard commands are `npm run validate`, `npm test`, `npm run test:release` and `npm run build:release -- --ref HEAD --dist tmp/release-check`. In PowerShell use `npm.cmd` if `npm.ps1` is blocked. Node 24, Python 3.11+ and Git suffice for portable checks; private sources and adjacent modules may enable additional integration tests.
+
+This structural update preserves runtime, translations, manifest, publication contracts and the historical guidance below. Compatibility numbers in older evidence are not new verification; the current manifest is authoritative. A local installation is not an active-world test.
+
+
 Proyecto: `translate-dnd5e-tomb-annihilation-es`, versión de trabajo **1.14.3**. Instalación: [README.md](README.md) y [README.en.md](README.en.md).
 
 ## Entorno y compatibilidad
@@ -8,7 +17,7 @@ Proyecto: `translate-dnd5e-tomb-annihilation-es`, versión de trabajo **1.14.3**
 
 ## Preparación y edición
 
-Parte de `develop` tras comprobar su relación con `main` y sus remotos. Conserva cambios locales ajenos; no fuerces referencias ni reutilices etiquetas publicadas. Registra las adaptaciones en [ADOPCION.md](dev-tools/homogeneizacion/ADOPCION.md).
+Parte de `develop` tras comprobar su relación con `main` y sus remotos. Conserva cambios locales ajenos; no fuerces referencias ni reutilices etiquetas publicadas. Registra las adaptaciones en [ADOPCION.md](docs/reports/standardization/adoption.md).
 
 `.editorconfig` define UTF-8, LF, dos espacios para JSON/YAML y cuatro para JS/Python; conserva espacios finales de Markdown. `.gitattributes` normaliza en Git y controla la exportación. No reformatees masivamente traducciones. Conserva IDs, UUID, claves, fórmulas, números mecánicos, rutas y estructura HTML; traduce solo los textos previstos por mappings y convertidores.
 

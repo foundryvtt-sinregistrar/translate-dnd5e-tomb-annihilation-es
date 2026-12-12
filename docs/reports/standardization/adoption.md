@@ -15,10 +15,10 @@ El perfil `text-only` ejecuta `dev-tools/buildScripts/text_only.py`. Lee las dos
 Validación posterior (2026-11-27), en `compat/dnd5e-6.1.1`: importación completa
 en copia QA, restauración de etiquetas de fichas frente a la sincronización
 asíncrona de Babele y marca verificada 6.1.1. Se conserva el perfil `text-only`.
-Evidencia y límites en [la validación](../VALIDACION-DND5E-6.1.1.md).
+Evidencia y límites en [la validación](../dnd5e-6.1.1-validation.md).
 
 Antes de actualizar herramientas comunes, compara la base registrada con la nueva revisión de PHB y revisa las diferencias de cada archivo. Conserva este perfil, las suites propias y los adaptadores. No sobrescribas traducciones ni adaptes una licencia mediante una copia ciega. Los SHA-256 del inventario identifican los bytes de Git sin conversiones LF/CRLF.
 
 ## Validación y commits
 
-El informe global registra los resultados definitivos, omisiones, inventario del ZIP y commits. Consulta `git log --oneline -- dev-tools/homogeneizacion/ADOPCION.md` para localizar la adopción. CI remota, pruebas funcionales en Foundry y publicación se verifican por separado; no se presentan como ejecutadas por una validación local.
+El informe global registra los resultados definitivos, omisiones, inventario del ZIP y commits. Consulta `git log --oneline -- docs/reports/standardization/adoption.md` para localizar la adopción. CI remota, pruebas funcionales en Foundry y publicación se verifican por separado; no se presentan como ejecutadas por una validación local.

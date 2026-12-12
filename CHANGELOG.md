@@ -5,11 +5,13 @@ Las nuevas entradas se redactan en español, bajo `[Unreleased]` y las categorí
 
 ## [Unreleased]
 
+- Standardize documentation layout and module instructions; preserve translation content, runtime paths and release-specific contracts.
+
 ## [1.14.3] - 2026-11-27
 
 ### Changed
 
-- Compatibilidad verificada con Foundry VTT 14.370 y D&D5e 6.1.1 mediante importación completa y comprobación tras recargar. Evidencia en [la validación](dev-tools/VALIDACION-DND5E-6.1.1.md).
+- Compatibilidad verificada con Foundry VTT 14.370 y D&D5e 6.1.1 mediante importación completa y comprobación tras recargar. Evidencia en [la validación](docs/reports/dnd5e-6.1.1-validation.md).
 
 ### Fixed
 
@@ -31,7 +33,7 @@ Las nuevas entradas se redactan en español, bajo `[Unreleased]` y las categorí
 
 ### Added
 
-- Evidencia y límites de la validación en `dev-tools/VALIDACION-COMPATIBILIDAD-6X.md`.
+- Evidencia y límites de la validación en `docs/reports/compatibility-6x-validation.md`.
 
 - Pruebas de regresión de formatos de colección, preservación de mecánicas y etiquetas de perfiles de invocación.
 
@@ -43,7 +45,7 @@ Las nuevas entradas se redactan en español, bajo `[Unreleased]` y las categorí
 
 ## [0.2.1] - 2026-09-28
 
-- Comprobados en Foundry 698 documentos, nombres y campos explícitos; importada y revisada una muestra. Evidencia y límites en `dev-tools/homogeneizacion/VALIDACION-FOUNDRY.md`.
+- Comprobados en Foundry 698 documentos, nombres y campos explícitos; importada y revisada una muestra. Evidencia y límites en `docs/reports/standardization/foundry-validation.md`.
 
 - Adoptada la licencia MIT para las aportaciones propias de foundryvtt-sinregistrar, conservando los derechos y condiciones de terceros.
 

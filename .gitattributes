@@ -40,3 +40,7 @@ staged.txt export-ignore
 # Archivos auxiliares específicos
 downloads-*.json export-ignore
 _toDoo.md export-ignore
+AGENTS.md export-ignore
+package.json export-ignore
+docs/ export-ignore
+local/ export-ignore
