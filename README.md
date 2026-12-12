@@ -2,73 +2,55 @@
 
 **Español** | [English](README.en.md)
 
-![Foundry minimum](https://img.shields.io/badge/Foundry_min-14.368%2B-green) ![Foundry verified](https://img.shields.io/badge/Foundry_verified-14.370-blue) ![dnd5e minimum](https://img.shields.io/badge/dnd5e_min-6.0.3%2B-blue) ![dnd5e verified](https://img.shields.io/badge/dnd5e_verified-6.1.1-blue) ![Babele minimum](https://img.shields.io/badge/Babele_min-2.9.1%2B-orange) ![Tomb of Annihilation required](https://img.shields.io/badge/Tomb_of_Annihilation-required-orange)
-
-**Versión actual — Foundry v14**
-
-![Foundry v14](https://img.shields.io/badge/Foundry-v14-green)
-![dnd5e 6.0.3](https://img.shields.io/badge/dnd5e-6.0.3-blue)
-![Babele 2.9.1 required](https://img.shields.io/badge/Babele-2.9.1_required-orange)
-![Tomb of Annihilation required](https://img.shields.io/badge/Tomb_of_Annihilation-required-orange)
-![Text only](https://img.shields.io/badge/package-text_only-lightgrey)
-
 [![Última versión](https://img.shields.io/github/v/release/foundryvtt-sinregistrar/translate-dnd5e-tomb-annihilation-es?label=versi%C3%B3n)](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-tomb-annihilation-es/releases/latest)
-[![Descargas de la última versión](https://img.shields.io/github/downloads/foundryvtt-sinregistrar/translate-dnd5e-tomb-annihilation-es/latest/total?label=descargas%20%C3%BAltima%20versi%C3%B3n)](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-tomb-annihilation-es/releases/latest)
-
 [![Descargas totales](https://img.shields.io/github/downloads/foundryvtt-sinregistrar/translate-dnd5e-tomb-annihilation-es/total?label=descargas%20totales)](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-tomb-annihilation-es/releases)
-
-
-**Español** | [English](README.en.md)
 
 Traducción para Foundry VTT mediante Babele. Identificador: `translate-dnd5e-tomb-annihilation-es`.
 
-## Estado
+## Compatibilidad
 
-Versión: **1.14.3**. Variante de prueba solo texto. Incluye cinco compendios y 126 claves de interfaz. La revisión textual consta como cerrada en los informes del proyecto; la validación funcional integral sigue pendiente. El paquete sustituye 47 rutas de imágenes españolas por las del módulo oficial y no incluye imágenes. Los rótulos de esas imágenes permanecen en su idioma original.
+Versiones declaradas en el manifiesto de **1.14.3**. «—» indica que el manifiesto carece de un valor para esa celda.
 
-Consulta [CHANGELOG.md](CHANGELOG.md).
+| Componente | Versión mínima | Versión verificada |
+| --- | --- | --- |
+| Foundry VTT | 14.368 | 14.370 |
+| dnd5e | 6.0.3 | 6.1.1 |
+| Babele | 2.9.1 | — |
+| `dnd-tomb-annihilation` | 2.0.0 | — |
+
+Instala **La tumba de la aniquilación** por separado y cumple las dependencias de Babele.
+
+En Foundry 14.370 y dnd5e 6.1.1 se comprobó una importación completa y su persistencia tras recargar. [Validación de la importación](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-tomb-annihilation-es/blob/v1.14.3/dev-tools/VALIDACION-DND5E-6.1.1.md)
 
 Comprobación del 28 de septiembre de 2026 en Foundry 14.368, dnd5e 6.0.3 y Babele 2.9.1: lectura de 698 documentos en 5 compendios, comprobación de nombres y campos de texto explícitos e importación y revisión visual de una muestra. No es una revisión lingüística ni funcional exhaustiva; permanecen algunas etiquetas inglesas del contenido original.
 
-## Requisitos
-
-Versiones declaradas en el manifiesto; «—» indica que no se declara ese límite.
-
-| Dependencia | Mínima | Verificada |
-|---|---|---|
-| Foundry VTT | 14.368 | 14.368 |
-| dnd5e | 6.0.3 | 6.0.3 |
-| babele | 2.9.1 | — |
-| dnd-tomb-annihilation | 2.0.0 | — |
-
-Instala y activa las dependencias, adquiriendo por separado los productos oficiales cuando sean necesarios.
-
-Antes de importar, desactiva en Babele **Sync imported Adventure token names**. Las variantes completa y solo texto comparten identificador: no se instalan como módulos distintos. Usa una importación nueva en un mundo de prueba para comprobar esta variante. La variante completa necesita recursos españoles que no están versionados; su reconstrucción no está disponible con este clon.
-
 ## Instalación
 
-En la configuración de Foundry, abre **Add-on Modules → Install Module** y utiliza este manifiesto:
+1. En el navegador de complementos de Foundry, elige **Instalar módulo**.
+2. Pega esta URL en el campo del manifiesto e instala la traducción.
 
-```text
-https://github.com/foundryvtt-sinregistrar/translate-dnd5e-tomb-annihilation-es/releases/latest/download/module.json
-```
+   ```text
+   https://github.com/foundryvtt-sinregistrar/translate-dnd5e-tomb-annihilation-es/releases/latest/download/module.json
+   ```
 
-Para instalar manualmente, descarga `translate-dnd5e-tomb-annihilation-es.zip` de las [releases](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-tomb-annihilation-es/releases). Con Foundry detenido, extrae la carpeta `translate-dnd5e-tomb-annihilation-es` en `Data/modules/`; el manifiesto debe quedar en `Data/modules/translate-dnd5e-tomb-annihilation-es/module.json`.
+Para instalar desde ZIP, descarga `translate-dnd5e-tomb-annihilation-es.zip` de las [publicaciones](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-tomb-annihilation-es/releases). Con Foundry detenido, extrae la carpeta en `Data/modules/` y verifica que el manifiesto quede en `Data/modules/translate-dnd5e-tomb-annihilation-es/module.json`. Después inicia Foundry.
 
-## Activación
+## Activación y uso
 
-1. Abre un mundo dnd5e.
-2. Activa Babele, sus dependencias, los productos oficiales requeridos y esta traducción.
-3. Selecciona **Español** y recarga el mundo.
-4. Abre un compendio traducido para comprobar el resultado.
+1. Abre un mundo de dnd5e.
+2. Activa Babele, sus dependencias, La tumba de la aniquilación y esta traducción.
+3. Selecciona **Español** como idioma de Foundry y recarga el mundo.
+4. Abre uno de los compendios descritos en el alcance de la traducción y comprueba los nombres y descripciones.
 
-El registro es automático para `es` y sus variantes regionales. Otros idiomas no activan la traducción española.
+Babele registra automáticamente el español (`es`) y sus variantes regionales, como `es-ES`.
 
-## Actualización
+### Antes de importar la aventura
 
-Actualiza desde Foundry o sustituye la carpeta con el ZIP publicado y Foundry detenido. Recarga el mundo. Las copias ya importadas no se sincronizan automáticamente: revisa las diferencias antes de sustituir documentos con cambios propios.
+Desactiva **Sync imported Adventure token names** en Babele y prueba una importación nueva en un mundo de prueba.
 
-## Contenido incluido
+## Alcance de la traducción
+
+Variante de prueba solo texto. Incluye cinco compendios y 126 claves de interfaz. La revisión textual consta como cerrada en los informes del proyecto; la validación funcional integral sigue pendiente. El paquete sustituye 47 rutas de imágenes españolas por las del módulo oficial y no incluye imágenes. Los rótulos de esas imágenes permanecen en su idioma original.
 
 - `dnd-tomb-annihilation.actors.json`.
 - `dnd-tomb-annihilation.adventures.json`.
@@ -76,11 +58,19 @@ Actualiza desde Foundry o sustituye la carpeta con el ZIP publicado y Foundry de
 - `dnd-tomb-annihilation.macros.json`.
 - `dnd-tomb-annihilation.tables.json`.
 
+## Actualización
+
+Actualiza desde Foundry o sustituye la carpeta con el ZIP publicado y Foundry detenido. Recarga el mundo. Las copias ya importadas no se sincronizan automáticamente: revisa las diferencias antes de sustituir documentos con cambios propios.
+
+[Historial de cambios](CHANGELOG.md)
+
 ## Limitaciones
 
-La cobertura textual y las pruebas automáticas no acreditan todas las automatizaciones de una partida. Conserva las limitaciones indicadas en Estado. Las copias importadas no se actualizan automáticamente. Las nuevas URLs de release necesitan una publicación con sus adjuntos; mientras no estén disponibles, utiliza un ZIP validado. No se distribuyen fuentes privadas, PDF, OCR ni exportaciones oficiales completas.
+Las variantes completa y solo texto comparten identificador. Usa una variante por instalación. Para reconstruir la variante completa se necesitan los recursos españoles privados del proyecto.
 
-## Soporte y contribuciones
+Los resultados de cobertura y de QA se limitan a los casos descritos en Compatibilidad. El ZIP de traducción contiene los archivos necesarios para Babele y excluye las fuentes privadas, PDF, OCR y exportaciones oficiales completas.
+
+## Soporte
 
 Comunica errores en las [incidencias](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-tomb-annihilation-es/issues), indicando versiones, compendio/documento afectado, pasos, resultado esperado y observado, y si se trata de una copia importada.
 
